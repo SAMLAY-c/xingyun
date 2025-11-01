@@ -8,7 +8,10 @@
       "Bash(code:*)",
       "Bash(node:*)",
       "Bash(npx http-server:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(npx prettier:*)",
+      "Bash(cp:*)"
     ],
     "deny": [],
     "ask": []
