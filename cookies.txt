@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.replit.com	TRUE	/	FALSE	1999999999	__cf_bm	L93KuaMS8P.LAAa6P_.dHBsoyDn1ujA.PDhKKlc4H6Q-1759645624-1.0.1.1-I9oEbClhBE.sx5AOUz8.iP4MDZH69pua_NhasErsoNLDMTv.rFMtnRXsXEqfiJbey9wbQRjWJ7GrAQadcUEirl5v.4IW8dFg.cSiClmBI9U
+.replit.com	TRUE	/	FALSE	1999999999	_cfuvid	tLHLk8HfmGrLsp55QslC65_SiaexgEOXmgUMDbzYtmg-1759645624298-0.0.1.1-604800000
+replit.com	TRUE	/	FALSE	1999999999	SameSite	None
+
