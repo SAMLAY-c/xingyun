@@ -1,21 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git init:*)",
-      "Bash(python3:*)",
-      "Bash(pkill:*)",
-      "Bash(curl:*)",
-      "Bash(code:*)",
-      "Bash(node:*)",
-      "Bash(npx http-server:*)",
-      "Bash(git add:*)",
-      "Bash(git commit:*)",
-      "Bash(npx prettier:*)",
-      "Bash(cp:*)",
-      "Bash(netstat:*)",
-      "Bash(findstr:*)",
-      "Bash(taskkill:*)",
-      "Bash(dir \"E:\" \")"
+      "Bash(python:*)",
+      "Bash(git config:*)",
+      "Bash(ssh:*)",
+      "Bash(git remote add origin:*)",
+      "Bash(git add:*)"
     ],
     "deny": [],
     "ask": []
